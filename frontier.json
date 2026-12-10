@@ -1,0 +1,12 @@
+{
+  "slug": "aurora-il-audit",
+  "nodeId": "aurora-il-audit",
+  "title": "Aurora spending audit",
+  "shortLabel": "Aurora audit",
+  "question": "Where does Aurora's public money go, and what specific spending anomalies stand out?",
+  "tags": [
+    "civic-audit"
+  ],
+  "repoUrl": "https://github.com/cobuildwithus/westmarch-aurora-il-audit",
+  "benchmarkToolsSha": null
+}
